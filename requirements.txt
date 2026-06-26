@@ -1,0 +1,9 @@
+pandas
+numpy
+tensorflow
+opencv-python
+matplotlib
+scikit-learn
+openpyxl
+pillow
+shap
